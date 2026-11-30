@@ -6,16 +6,16 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     8.84015,
-     44.41653
+     8.84014,
+     44.41655
     ]
    },
    "properties": {
     "name": "JOMAR-Prova",
     "mmsi": "339926000",
     "speed_kn": 0,
-    "course": 38.9,
-    "last_position": "2026-11-28 00:43:48.649145514 +0000 UTC"
+    "course": 312.7,
+    "last_position": "2026-11-30 11:44:08.112864315 +0000 UTC"
    }
   },
   {
