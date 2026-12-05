@@ -34,6 +34,23 @@
     "course": 146.7,
     "last_position": "2026-11-30 02:13:21.732901858 +0000 UTC"
    }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.68667,
+     44.39914
+    ]
+   },
+   "properties": {
+    "name": "Prova",
+    "mmsi": "247282220",
+    "speed_kn": 0,
+    "course": 360,
+    "last_position": "2026-12-05 17:17:31.6345494 +0000 UTC"
+   }
   }
  ]
 }

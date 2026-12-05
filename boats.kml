@@ -20,5 +20,11 @@
       <styleUrl>#barca</styleUrl>
       <Point><coordinates>10.24126,43.85553,0</coordinates></Point>
     </Placemark>
+    <Placemark>
+      <name>Prova</name>
+      <description>MMSI 247282220 - ultima posizione: 2026-12-05 17:17:31.6345494 +0000 UTC - velocita: 0 nodi</description>
+      <styleUrl>#barca</styleUrl>
+      <Point><coordinates>8.68667,44.39914,0</coordinates></Point>
+    </Placemark>
   </Document>
 </kml>
