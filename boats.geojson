@@ -7,15 +7,15 @@
     "type": "Point",
     "coordinates": [
      8.84014,
-     44.41655
+     44.41652
     ]
    },
    "properties": {
     "name": "JOMAR-Prova",
     "mmsi": "339926000",
     "speed_kn": 0,
-    "course": 312.7,
-    "last_position": "2026-11-30 11:44:08.112864315 +0000 UTC"
+    "course": 249.4,
+    "last_position": "2026-12-06 04:02:42.443910051 +0000 UTC"
    }
   },
   {
