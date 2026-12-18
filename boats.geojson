@@ -40,16 +40,16 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     8.68661,
-     44.39919
+     8.68666,
+     44.39916
     ]
    },
    "properties": {
     "name": "Prova",
     "mmsi": "247282220",
-    "speed_kn": 0.1,
+    "speed_kn": 0,
     "course": 360,
-    "last_position": "2026-12-17 23:08:32.275963974 +0000 UTC"
+    "last_position": "2026-12-18 08:23:32.492669702 +0000 UTC"
    }
   }
  ]
