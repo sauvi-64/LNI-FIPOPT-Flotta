@@ -22,9 +22,9 @@
     </Placemark>
     <Placemark>
       <name>Prova</name>
-      <description>MMSI 247282220 - ultima posizione: 2026-12-18 08:23:32.492669702 +0000 UTC - velocita: 0 nodi</description>
+      <description>MMSI 247282220 - ultima posizione: 2026-12-19 13:38:31.700037148 +0000 UTC - velocita: 0.2 nodi</description>
       <styleUrl>#barca</styleUrl>
-      <Point><coordinates>8.68666,44.39916,0</coordinates></Point>
+      <Point><coordinates>8.68666,44.39917,0</coordinates></Point>
     </Placemark>
   </Document>
 </kml>
